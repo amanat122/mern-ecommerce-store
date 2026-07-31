@@ -1,5 +1,5 @@
-# LuxeCommerce
 
+#Shoponix
 A full-stack eCommerce demo with a premium React storefront and a Node.js REST API backed by MongoDB. It includes authentication, catalog browsing with search and filters, cart and checkout, reviews, wishlist, recently viewed products, and an admin control panel.
 
 ## Tech stack
